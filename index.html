@@ -2627,7 +2627,7 @@ function toggleBloodTest(id, button) {
             if (isFemale && [54, 60, 66].includes(age)) items.push('골밀도 · 54·60·66세 여성');
 
             if (age >= 40 && matchingYear) items.push('위암 검진 · 40세 이상');
-            if (age >= 50) items.push('대장암 검진 · 50세 이상, 매년.');
+            if (age >= 50) items.push('대장암 검진 · 50세 이상, 매년');
             if (isFemale && age >= 40 && matchingYear) items.push('유방암 검진 · 40세 이상 여성');
             if (isFemale && age >= 20 && matchingYear) items.push('자궁경부암 검진 · 20세 이상 여성');
 
@@ -2680,9 +2680,9 @@ function toggleBloodTest(id, button) {
                     const text = document.createElement('span');
                     text.append(label, ' · ' + detail);
                     if (title === '대장암 검진') {
-                        const coverage = document.createElement('strong');
+                        const coverage = document.createElement('span');
                         coverage.className = 'block';
-                        coverage.textContent = '국가 대장암검진에서는 분변잠혈검사 양성 시 2단계 대장내시경 검사를 받으실 수 있습니다. 수면 비용은 별도입니다.';
+                        coverage.textContent = '대변검사 양성 시 대장내시경 (수면비 별도)';
                         text.append(coverage);
                     }
                     if (title === '폐암 검진') {
